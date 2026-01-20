@@ -1,0 +1,43 @@
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    DIGITAL SERVICES GROUP                                    │
+│               Cloud Solutions & IT Consulting                                │
+│        100 Tech Plaza, Austin, TX 78701 | support@digitalservices.com       │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+                              SALES INVOICE
+
+Invoice ID: DSG-2024-Q2-089
+Date Issued: April 22, 2024
+Customer: Retail Chain Corp
+Account Number: ACC-789123
+
+Billing Address:
+Retail Chain Corp
+555 Commerce Street
+Dallas, TX 75201
+
+───────────────────────────────────────────────────────────────────────────────
+
+#  Description                                    Units   Rate      Total
+───────────────────────────────────────────────────────────────────────────────
+1  Cloud Infrastructure (AWS) - Monthly           1      $3,500.00  $3,500.00
+2  Database Hosting (Managed) - Monthly            1      $1,200.00  $1,200.00
+3  API Gateway Service - Monthly                    1      $450.00    $450.00
+4  Data Backup & Recovery - Monthly                 1      $800.00    $800.00
+5  Security Monitoring Service - Monthly           1      $650.00    $650.00
+6  Technical Support (Premium Tier) - Monthly       1      $1,500.00  $1,500.00
+
+───────────────────────────────────────────────────────────────────────────────
+                                                                    Subtotal: $8,100.00
+                                                                    Discount (5%): -$405.00
+                                                                    Tax (6.25%): $481.44
+                                                                    TOTAL: $8,176.44
+───────────────────────────────────────────────────────────────────────────────
+
+Currency: USD
+Payment Due: May 22, 2024
+Payment Method: Wire Transfer or ACH
+
+Questions? Contact billing@digitalservices.com
+
+───────────────────────────────────────────────────────────────────────────────

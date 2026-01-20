@@ -1,0 +1,37 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         GLOBAL MANUFACTURING LTD                              ║
+║                   789 Industrial Park, Building A                             ║
+║                   Chicago, IL 60601 | www.globalmfg.com                      ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+INVOICE #: GLB-2024-0428
+DATE: March 10, 2024
+CUSTOMER PO: PO-789456
+CUSTOMER: Advanced Components LLC
+
+SHIP TO:
+Advanced Components LLC
+321 Warehouse Blvd
+Detroit, MI 48201
+
+═══════════════════════════════════════════════════════════════════════════════
+
+LINE  PRODUCT NAME                    QUANTITY    PRICE EACH    AMOUNT
+═══════════════════════════════════════════════════════════════════════════════
+  1   Steel Rods (Grade A)              250        $45.00        $11,250.00
+  2   Aluminum Sheets (4x8)             120        $85.50        $10,260.00
+  3   Welding Wire (Spool)               50        $32.00         $1,600.00
+  4   Industrial Bolts (M12)           1000        $0.75           $750.00
+  5   Safety Equipment Kit               25        $125.00        $3,125.00
+
+═══════════════════════════════════════════════════════════════════════════════
+                                                          SUBTOTAL: $26,985.00
+                                                          SHIPPING: $450.00
+                                                          TAX: $2,158.80
+                                                          TOTAL: $29,593.80
+═══════════════════════════════════════════════════════════════════════════════
+
+CURRENCY: USD
+PAYMENT TERMS: 2/10 Net 30 (2% discount if paid within 10 days)
+
+═══════════════════════════════════════════════════════════════════════════════

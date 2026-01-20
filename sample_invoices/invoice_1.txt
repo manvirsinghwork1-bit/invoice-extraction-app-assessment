@@ -1,0 +1,39 @@
+================================================================================
+                              ACME CORPORATION
+                        123 Business Street, Suite 100
+                        New York, NY 10001, USA
+                        Phone: (555) 123-4567
+                        Email: billing@acme.com
+================================================================================
+
+                                    INVOICE
+
+Invoice Number: INV-2024-001
+Invoice Date: 2024-01-15
+Due Date: 2024-02-15
+
+Bill To:
+Tech Solutions Inc.
+456 Innovation Drive
+San Francisco, CA 94102
+
+================================================================================
+Item Description                          Qty    Unit Price    Line Total
+================================================================================
+1. Enterprise Software License            5      $1,200.00     $6,000.00
+2. Annual Support & Maintenance           1      $2,500.00     $2,500.00
+3. Professional Services (40 hours)       40     $150.00       $6,000.00
+4. Training Workshop                      2      $800.00       $1,600.00
+
+================================================================================
+                                                              Subtotal: $16,100.00
+                                                              Tax (8.5%): $1,368.50
+                                                              TOTAL: $17,468.50
+================================================================================
+
+Payment Terms: Net 30
+Currency: USD
+
+Thank you for your business!
+
+================================================================================
